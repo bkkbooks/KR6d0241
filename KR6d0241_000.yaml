@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6d0241/x/v1/juan/0
+seq: 0
+front:
+  text: 山家緒餘集目次卷上教篇開權通論十篇聲聞化源化三篇索車三一義二篇齊探經旨說二篇三分正義三分餘義三疑通說部教大節義無量義經同異體論方便品題原旨一曰非問龍女成佛權實文旨四伏疑釋難六重本迹辨誤卷中法華祕密例三疊流變說得得大要論右繞議圓宗修性離合論十篇性惡義三篇六即義二篇雙遊義三篇圓斷直說卷下三法縱橫義三篇祕密傳不傳義置毒喻論光明題旨判提謂經釋難識辨三篇三藏菩薩斷伏義家家定頌說涅槃五佛子回心義觀篇觀境真妄論十篇心造文旨三千總別義十種境界義示陀羅尼行位授安心法義香華體遍說輔行普門子序略釋山家緒餘集目次終
+  hash: sha256:c51abc0dce90ecfc01a8868b2374472a820517956a9e0835e6cd8e218f7176e9
+  markers:
+  - {type: 其他, offset: 0, content: 山家緒餘集目次, id: KR6d0241_X_000-mulu-1, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 山家緒餘集
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X57/X57n0965.xml
+    old_id: X57n0965
+hash: sha256:6083344492888441ca4d5fdd10f223f576f0f4db495bd4ed994c919bb6775680
