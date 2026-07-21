@@ -19,12 +19,12 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6d0241_000-X.yaml, hash: 'sha256:263ae3f5c5f06bcf0365fca786873acb861874f6b2cdaf3522bdeaebbd97925d'}
+  - {seq: 0, filename: KR6d0241_000-X.yaml, hash: 'sha256:e16922681907777b9d388a436f12452a1376eb7f001aca295de1b2d5475c7cb9'}
   - {seq: 1, filename: KR6d0241_001-X.yaml, hash: 'sha256:081782a30ce1fdf9a6f599f01ad7c41a19b6a969d80de1da0cd84316a2082171'}
   - {seq: 2, filename: KR6d0241_002-X.yaml, hash: 'sha256:19f06bdc518e521d140eb1349d1472b912b0546b231c15f82a886afb4d73f1d1'}
   - {seq: 3, filename: KR6d0241_003-X.yaml, hash: 'sha256:48b664565b919f6497a945ca4fc9c2f8a10e133add7ac0353a149abebc8139b3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6d0241_000-X.markers.yaml, hash: 'sha256:ebf46bee00a09efdc605fef2539f61699584f4508caf878a7432b77871155c24'}
+  - {seq: 0, role: markers, filename: assets/KR6d0241_000-X.markers.yaml, hash: 'sha256:2258ceb6dcd895d0e49efeee32779e66b60c0d6c1ccefb891b07d06e7e0ae78d'}
   - {seq: 1, role: markers, filename: assets/KR6d0241_001-X.markers.yaml, hash: 'sha256:a512ed36dd89128bb932cd07a62b0aa8b7d9479d94c88550c3bc3c4f6f2925a7'}
   - {seq: 2, role: markers, filename: assets/KR6d0241_002-X.markers.yaml, hash: 'sha256:d41e5dde0873a950eaea26a1d06c4b904ff4b697dd11764400fecb022c7ac273'}
   - {seq: 3, role: markers, filename: assets/KR6d0241_003-X.markers.yaml, hash: 'sha256:a570406f4278d2b2f332a25dc830bd0e595f30f8479bfad12fcddf67c11c267c'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6d0241_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 山家緒餘集目次
@@ -1019,4 +1019,4 @@ table_of_contents:
   label: 宗門尊祖議
   type: mulu
   level: 1
-hash: sha256:ad8dc8d2828a206184487b2b61bf02d39ecd621b30b9cd5709fabca29b0af125
+hash: sha256:4c87d4a188639dfd0a0191565edff92dc47ea237518462d1b756ffedefea1949
